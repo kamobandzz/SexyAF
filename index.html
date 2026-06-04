@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SexyAf Boutique</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">SexyAf Boutique</div>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+<section class="lookbook">
+    <h2>Shop the Collection</h2>
+    <img src="images/catalog.jpg" alt="SexyAf Boutique Collection">
+</section>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Turn Heads. Feel Confident.</h1>
+      <p>Bold, stylish outfits curated for your everyday glow-up.</p>
+      <button onclick="scrollToShop()">Shop New Arrivals</button>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="feature">🚚 Fast Shipping</div>
+    <div class="feature">💎 Trendy Styles</div>
+    <div class="feature">🔥 New Drops Weekly</div>
+  </section>
+
+  <!-- SHOP -->
+  <section id="shop">
+    <h2>New Arrivals</h2>
+
+    <div class="products">
+
+      <div class="card">
+        <img src="https://via.placeholder.com/300x400" />
+        <h3>Two Piece Set</h3>
+        <p>$35</p>
+        <button>View Item</button>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/300x400" />
+        <h3>Streetwear Dress</h3>
+        <p>$28</p>
+        <button>View Item</button>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/300x400" />
+        <h3>Casual Fit Set</h3>
+        <p>$30</p>
+        <button>View Item</button>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/300x400" />
+        <h3>Luxury Lounge Set</h3>
+        <p>$40</p>
+        <button>View Item</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About SexyAf Boutique</h2>
+    <p>
+      We’re a modern fashion boutique bringing you bold, affordable, and stylish outfits.
+      Every piece is selected to help you stand out and feel confident wherever you go.
+    </p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: contact@sexyafboutique.com</p>
+    <p>Instagram: @sexyafboutique</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 SexyAf Boutique. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function scrollToShop() {
+    document.getElementById("shop").scrollIntoView({ behavior: "smooth" });
+  }
+
+  const buttons = document.querySelectorAll(".card button");
+
+  buttons.forEach((btn, index) => {
+    btn.addEventListener("click", () => {
+      alert("Product page coming next upgrade 🔥 Item #" + (index + 1));
+    });
+  });
+  </script>
+
+</body>
+</html>
